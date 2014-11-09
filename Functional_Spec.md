@@ -61,7 +61,7 @@ This will be the probably be the page most users encounter on the site. It will 
 This will be a pair of pages that are similar, but will show additional options for organizers. These will also be mirrored in emails that will present the same data, but without the need to access the site.
 
 ### Results page (voter)
-This will be page will show what the voter selected and what the overall results are (either in progress or final).
+This will be page will show anonymized individual votes. This would be in addition to the same overall results seen by voters (either in progress or final).
 
 ### Results page (organizer)
 This will be the similar to the voter results screen, but with additional option. It will show the overall results and their individual votes. But it will also show how many voters have invited/voted/not-voted. It will also show the full list of selections by voter so that the organizer can use that data to validate against any voters who may have issues with the final outcome. Additionally this will allow them to close a poll if it has been left open-ended on time. (Not sure if we want to allow them to warn that the polls will be closing in x minutes/hours).
