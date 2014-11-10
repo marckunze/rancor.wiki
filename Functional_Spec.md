@@ -1,9 +1,9 @@
-#Rancor
+#rancor
 ##Functional Specification
-By the _Rancor Team_
+By the _rancor Team_
 
 #Overview
-__Rancor__ is a ranked choice service that allows people to coordinate basic voting to based on ranked choice voting.
+__rancor__ is a ranked choice service that allows people to coordinate basic voting to based on ranked choice voting.
 
 __This spec tries to keep up with the project, but will never be complete.__ All of this information will need to be revised several times over the lifetime of the project, and will evolve as needed. The graphics and layout are merely guidelines and might not match the final product.
 
@@ -20,7 +20,7 @@ Bob, Junior, and Gilda all receive the emails from rancor letting them know that
 Finally once the poll is closed Melissa and her department get confirmation emails showing them what the results were. Everyone gets a basic summary showing what the top choice was. But Melissa since she is the organizer also gets a more detailed result showing what the votes were for every user so if their are any complaints saying that she just picked and this was all a scam she has the numbers to back it up.
 
 ##Scenario 2: Programming language selection with the Foo Project
-Project Foo has an idea for a possibly interesting web application. But since the team comes from a variety of backgrounds and programming language familiarities they have a hard time deciding how to implement it all. So one of them who has used Rancor in the past decides to go to their account and create a new poll. They fill in all of the various options for the new poll but they set it to limit to the top two choices since they don't want everyone to plow in every possible language like PERL or PHP.
+Project Foo has an idea for a possibly interesting web application. But since the team comes from a variety of backgrounds and programming language familiarities they have a hard time deciding how to implement it all. So one of them who has used rancor in the past decides to go to their account and create a new poll. They fill in all of the various options for the new poll but they set it to limit to the top two choices since they don't want everyone to plow in every possible language like PERL or PHP.
 
 The organizer doesn't set the poll to close by time since they don't have a fixed deadline. But this is okay since the have an account that they can get back in and manually close the poll once everyone has sent in their decisions on it.
 
@@ -30,7 +30,7 @@ The organizer doesn't set the poll to close by time since they don't have a fixe
 - Facebook oauth, since none of us have familiarity this may be a bit too much to implement.
 - Countdown timers? This would be on the pages to show how long the users have until the polls close.
 
-#Rancor flowchart
+#rancor flowchart
 
 #Screen by screen specification
 ##Home page
