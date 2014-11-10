@@ -30,8 +30,6 @@ The organizer doesn't set the poll to close by time since they don't have a fixe
 - Facebook oauth, since none of us have familiarity this may be a bit too much to implement.
 - Countdown timers? This would be on the pages to show how long the users have until the polls close.
 
-#rancor flowchart
-
 #Screen by screen specification
 ##Home page
 This will be a simple page welcoming users and leading them to their two options. _Are you a voter?_ will lead to a voter options page where they can perform the various options allowed them. The _Are you organizing a vote?_ would lead to a page with poll creation links.
