@@ -25,10 +25,10 @@ Project Foo has an idea for a possibly interesting web application. But since th
 The organizer doesn't set the poll to close by time since they don't have a fixed deadline. But this is okay since the have an account that they can get back in and manually close the poll once everyone has sent in their decisions on it.
 
 #Non Goals
-- Authentication of any kind, this may be a bit much to implement, may have to use token method for now.
 - Automatic allocation based on voting (group project assignment). It might be a bit too involved to have voters assigned to a ranked vote based on maximum users allowed per group. This might be a bit involved with the algorithm when you limit it to top two, and have to assign them into the groups based on a member cap.
 - Facebook oauth, since none of us have familiarity this may be a bit too much to implement.
 - Countdown timers? This would be on the pages to show how long the users have until the polls close.
+- User menu, once a user creates an account they would be shown a list of polls and votes.
 
 #Screen by screen specification
 ##Home page
@@ -50,7 +50,7 @@ This will be a basic successful creation page(or email) that will show them the 
 Similar to the organizer creation page, but with an invitation to participate by user named _someuser_ in poll _foo_ with description _bar_, set to close at _date-time_ and can be accessed by _somelink_ or using access key _blahblahblah_.
 
 ##Voter(respondent) menu page
-This would be the main screen for voters if they aren't accessing via direct links. So if they have been invited to a poll they will click on the link to access it, be prompted for their access key (assuming they aren't logged in) and be taken to the poll in question. If they've voted it will take them to their personal results page for whichever poll the access key is tied to.
+This would be the main screen for voters if they aren't accessing via direct links. So if they have been invited to a poll they will click on the link to access it, be prompted for their access key (assuming they aren't logged in) and be taken to the pollon in question. If they've voted it will take them to their personal results page for whichever poll the access key is tied to.
 
 ##Voting page
 This will be the probably be the page most users encounter on the site. It will allow them to access the polls that have been set up for them by the organizer to vote on. They would have ea list of choices with a text box to allow them to number their choices from one until the length of the list on their preference (This might be displayed in Random order, or alphabetical to avoid bias). If the organizer has set this to cap out the number of choices they make it will limit their choices to a set limit. Once they have entered all of their choices into the poll they will then click a validate link. The validate link will display a confirmation box with the votes they have selected ordered by their rank. This would give them the ability to confirm their selections before finally submitting them. From there, they will be linked to the confirmation/results page.
@@ -63,3 +63,18 @@ This will be page will show anonymized individual votes. This would be in additi
 
 ### Results page (organizer)
 This will be the similar to the voter results screen, but with additional option. It will show the overall results and their individual votes. But it will also show how many voters have invited/voted/not-voted. It will also show the full list of selections by voter so that the organizer can use that data to validate against any voters who may have issues with the final outcome. Additionally this will allow them to close a poll if it has been left open-ended on time. (Not sure if we want to allow them to warn that the polls will be closing in x minutes/hours).
+
+## Registration
+A few possible scenarios on registration. Trying to clear things up.
+
+### Vote once, never register
+A voter responds to a poll based on an invite, they don't have an account, but they can still click on the link all the same. They submit their vote but don't register which is fine. 
+
+### Vote mutliple times, eventually register
+A voter would respond to multiple independent polls. After the third or fourth poll they finally cave and want to see what the hell they've voted on in one place instead of going through old emails. So they create an account which shows them their old polls, which allow them to revisit what they've worked on.
+
+__Technical note__
+It would probably be easiest if we tied votes/invites to their email, then on account creation link the account to past actions.
+
+### Voting when already registered (non-goal)
+This would be similar to what already happens with poll organizers when they create an account. Since the user has an account they would have a list of all of their created polls and votes they participated in (both open and closed).
