@@ -15,6 +15,12 @@ See the [Wiki](https://github.com/marckunze/rancor/wiki) for the functional spec
 ## What does it do?
 Resolves the restaurant choice dilemma. Create a poll, invite who you need to pick. They vote, you go to figure out lunch without spending all morning on it. Then it solves what bar to go at the end of the day.
 
+## Data definition
+Polls and data are structured as below.
+
+![rancor-erd-2014-12-01-19-15](https://cloud.githubusercontent.com/assets/1037136/5257500/9d946336-798e-11e4-90d8-27b97a1c5fc9.png)
+
+
 ## Build & run
 To build and run a local copy
 
