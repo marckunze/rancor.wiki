@@ -18,7 +18,7 @@ Resolves the restaurant choice dilemma. Create a poll, invite who you need to pi
 ## Data definition
 Polls and data are structured as below.
 
-![rancor-erd-2014-12-01-19-15](https://cloud.githubusercontent.com/assets/1037136/5257500/9d946336-798e-11e4-90d8-27b97a1c5fc9.png)
+![rancor-erd-2014-12-01-19-15-300px](https://cloud.githubusercontent.com/assets/1037136/5257527/f97ad568-798e-11e4-9e6c-f4b3f09eddcd.png)
 
 
 ## Build & run
