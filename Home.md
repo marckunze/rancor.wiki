@@ -29,8 +29,13 @@ While logged in, click the button labeled New Poll in the top menu bar. You will
 * **Options** - Enter the “candidates” for your poll. To add more options, press the plus sign (+) above **# of Options**.
 * **Participants** - Enter the email addresses of anyone who you want to vote in the poll. Rancor will send an invitation to that user, and they will be prompted to sign up for an account if they don’t already have one.
 
-When you’ve filled out all the fields, click on Create and your new poll will be posted!
+When you’ve filled out all the fields, click on **Create** and your new poll will be posted!
 
+**Home Screen**
+
+Your account home page shows the polls that you have created and been invited to, and provides several options for working with your polls. 
+
+This page shows the polls that you have created, and provides links to the **Results** page, the **Voting** page and to a pop-up box showing the poll description. It also displays the status of the poll - either _Poll is Closed_, or the closing time for the poll. If you are the owner of the poll, there will also be a **Close Poll** button that lets you end the voting early.
 
 ## Communication
 * Google Group: [ranked-chooser-ccsf-cs177](groups.google.com/forum/#!forum/ranked-chooser-ccsf-cs177)
