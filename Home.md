@@ -19,6 +19,18 @@ At www.rancor.com click the Register button in the upper-left corner. Enter your
 
 In the top bar, enter your username or email address and password in the indicated text boxes and press sign in. This will take you to your home page, which displays polls you have created (My Polls) and polls which you have been invited to vote on (Polls Invited To).
 
+### Using Rancor
+
+**Creating A New Poll**
+While logged in, click the button labeled New Poll in the top menu bar. You will see the following options:
+* Poll Question - The question that you are asking with your poll - Where should we get dinner tonight? - What kind of dog do you like best?
+* Poll Description - A description of the poll to provide more information to your pollees - It’s time for the annual holiday party! We will be meeting at the winning restaurant at 6:00 p.m. on Friday! - I am getting a new puppy and looking for suggestions, thanks everyone!
+* Poll Closing Date/Time - The point at which the poll will no longer accept new votes. You also have the option to close a poll early from your Home page (see below).
+* Options - Enter the “candidates” for your poll. To add more options, press the plus sign (+) above # of Options.
+* Participants - Enter the email addresses of anyone who you want to vote in the poll. Rancor will send an invitation to that user, and they will be prompted to sign up for an account if they don’t already have one.
+When you’ve filled out all the fields, click on Create and your new poll will be posted!
+
+
 ## Communication
 * Google Group: [ranked-chooser-ccsf-cs177](groups.google.com/forum/#!forum/ranked-chooser-ccsf-cs177)
 * Oh, and we've got issues , [GitHub Issues](https://github.com/marckunze/rancor/issues), but who doesn't
