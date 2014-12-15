@@ -8,6 +8,12 @@ A project for City College of San Francisco (CCSF) CS 177 (Software Engineering)
 ## Full Documentation
 See the [Wiki](https://github.com/marckunze/rancor/wiki) for the functional spec, and other information.
 
+## User Documentation
+### Getting Started
+**Registering for an Account**
+**Logging In**
+
+
 ## Communication
 * Google Group: [ranked-chooser-ccsf-cs177](groups.google.com/forum/#!forum/ranked-chooser-ccsf-cs177)
 * Oh, and we've got issues , [GitHub Issues](https://github.com/marckunze/rancor/issues), but who doesn't
