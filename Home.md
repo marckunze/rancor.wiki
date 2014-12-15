@@ -10,9 +10,14 @@ See the [Wiki](https://github.com/marckunze/rancor/wiki) for the functional spec
 
 ## User Documentation
 ### Getting Started
+
 **Registering for an Account**
+
+At www.rancor.com click the Register button in the upper-left corner. Enter your preferred username, email address, and password. If either the username or email address is already in use, you will receive an error. Please change the required field and try again.
+
 **Logging In**
 
+In the top bar, enter your username or email address and password in the indicated text boxes and press sign in. This will take you to your home page, which displays polls you have created (My Polls) and polls which you have been invited to vote on (Polls Invited To).
 
 ## Communication
 * Google Group: [ranked-chooser-ccsf-cs177](groups.google.com/forum/#!forum/ranked-chooser-ccsf-cs177)
