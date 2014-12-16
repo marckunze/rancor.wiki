@@ -1,4 +1,3 @@
-## User Documentation
 ### Getting Started
 
 **Registering for an Account**
