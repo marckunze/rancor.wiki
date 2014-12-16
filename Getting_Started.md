@@ -1,11 +1,38 @@
 # Getting started
+The following is to install and run a local copy.  
+
+##Cloning this Repository
+1. Install git locally.
+
+1. Set up git including user.name and user.email (https://help.github.com/articles/set-up-git/).
+
+1. Generate SSH key and add to your github account.
+
+1. Clone repository:  
+    via SSH:
+
+        git clone git@github.com:marckunze/rancor.git
+
+    or via HTTP:
+
+        git clone https://github.com/marckunze/rancor.git
+
+    That should copy the repository to a directory named rancor into your working directory.
+
+1. cd to your rancor/ directory. Do another clone, but with the wiki.  
+    via SSH:
+
+        git clone git@github.com:marckunze/rancor.wiki.git
+
+    or via HTTP:
+
+        https://github.com/marckunze/rancor.wiki.git
+
+    You should have a new rancor.wiki/ directory with the Functional_Spec.md and a Home.md in it.
+
+
 ##Installing and Setting up Ruby Version Manager
-If you are missing some of the dependencies, follow the suggestions given by the OS.  
-The following is to install and run a local copy.
-
-Update installed software.
-
-    $ sudo apt-get update
+If you are missing some of the dependencies, follow the suggestions given by the OS.
 
 Install Ruby Version Manager(RVM).
 
@@ -25,7 +52,8 @@ Install and set what version of Ruby to use.
 Go to the rancor directory. Enter the following in the terminal.
 
     $ bundle install
-Or
+
+   OR
 
     $ bundle install --without production
 
@@ -79,14 +107,16 @@ A build(without production) should look like this:
 
 
 ##Running
-Within the rancor directory, enter the following in the terminal.
+Go to the rancor directory. Enter the following in the terminal.
 
     $ rackup
 
 You will see something like this.
 
-    OUTPUT: INFO  WEBrick::HTTPServer#start: pid=4333 port=9292
+    INFO  WEBrick 1.3.1
+    INFO  ruby 2.0.0 (2014-11-13) [i686-linux]
+    INFO  WEBrick::HTTPServer#start: pid=4333 port=_9292_
 
 Open a browser and enter the following. The 9292 is from port=9292.
 
-    localhost:9292
+    localhost:_9292_
