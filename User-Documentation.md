@@ -2,7 +2,7 @@
 
 **Registering for an Account**
 
-At www.rancor.com click the Register button in the upper-left corner. Enter your preferred username, email address, and password. If either the username or email address is already in use, you will receive an error. Please change the required field and try again.
+At https://rancor.herokuapp.com/ click the Register button in the upper-left corner. Enter your preferred username, email address, and password. If either the username or email address is already in use, you will receive an error. Please change the required field and try again.
 
 **Logging In**
 
