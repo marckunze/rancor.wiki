@@ -1,7 +1,7 @@
 # Getting started
-The following is to install and run a local copy.  
+The following is to install and run a local copy or Rancor.  
 
-##Cloning this Repository
+##Cloning the Repository
 1. Install git locally.
 
 1. Set up git including user.name and user.email (https://help.github.com/articles/set-up-git/).
@@ -28,7 +28,7 @@ The following is to install and run a local copy.
 
         https://github.com/marckunze/rancor.wiki.git
 
-    You should have a new rancor.wiki/ directory with the Functional_Spec.md and a Home.md in it.
+    You should have a new rancor.wiki/ directory.
 
 
 ##Installing and Setting up Ruby Version Manager
@@ -53,7 +53,7 @@ Go to the rancor directory. Enter the following in the terminal.
 
     $ bundle install
 
-   OR
+OR
 
     $ bundle install --without production
 
@@ -115,8 +115,8 @@ You will see something like this.
 
     INFO  WEBrick 1.3.1
     INFO  ruby 2.0.0 (2014-11-13) [i686-linux]
-    INFO  WEBrick::HTTPServer#start: pid=4333 port=_9292_
+    INFO  WEBrick::HTTPServer#start: pid=4333 port=9292
 
 Open a browser and enter the following. The 9292 is from port=9292.
 
-    localhost:_9292_
+    localhost:9292
