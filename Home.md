@@ -17,7 +17,7 @@ At www.rancor.com click the Register button in the upper-left corner. Enter your
 
 **Logging In**
 
-In the top bar, enter your username or email address and password in the indicated text boxes and press sign in. This will take you to your home page, which displays polls you have created (My Polls) and polls which you have been invited to vote on (Polls Invited To).
+In the top bar, enter your username or email address and password in the indicated text boxes and press sign in. This will take you to your home page, which displays polls you have created (**My Polls**) and polls which you have been invited to vote on (**Polls Invited To**).
 
 ### Using Rancor
 
