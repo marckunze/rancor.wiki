@@ -1,7 +1,6 @@
 # Getting started
 ##Installing and Setting up Ruby Version Manager
-If you are missing some of the dependencies, follow the suggestions given by the OS.
-
+If you are missing some of the dependencies, follow the suggestions given by the OS.  
 The following is to install and run a local copy.
 
 Update installed software.
