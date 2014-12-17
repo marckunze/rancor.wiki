@@ -4,9 +4,9 @@ The following is to install and run a local copy or Rancor.
 ##Cloning the Repository
 1. Install git locally.
 
-1. Set up git including user.name and user.email (https://help.github.com/articles/set-up-git/).
+1. Set up git including user.name and user.email (See https://help.github.com/articles/set-up-git/).
 
-1. Generate SSH key and add to your github account.
+1. Generate SSH key and add to your github account.(Optional but recommended)  (See https://help.github.com/articles/generating-ssh-keys/)
 
 1. Clone repository:  
     via SSH:
